@@ -1,0 +1,28 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Database (local memory)
+*.db
+jarvis_memory.db
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Test / experimental files
+mic_test.wav
+test_mic.py
+voice_loop.py
+setup_web.py
+# Piper TTS models (বড় বাইনারি ফাইল, আলাদাভাবে ডাউনলোড করতে হবে)
+models/
